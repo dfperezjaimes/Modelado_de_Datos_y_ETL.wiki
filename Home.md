@@ -10,10 +10,10 @@ Bienvenido a la Wiki central del equipo de trabajo. Este espacio documenta de ma
 
 | Nombres | Correo UniAndes |
 | :--- | :--- |
-| Diego Felipe Pérez Jaimes | df.perezj@uniandes.edu.co |
-| [Integrante 2] | [correo@uniandes.edu.co] |
-| [Integrante 3] | [correo@uniandes.edu.co] |
-| [Integrante 4] | [correo@uniandes.edu.co] |
+| Maria Paula Escobar Ardila | mp.escobar@uniandes.edu.co |
+| Ximena Meléndez | c.melendezv@uniandes.edu.co |
+| Camila Pérez Cárdenas | a.perez36@uniandes.edu.co |
+| Daniel Felipe Pérez Jaimes | df.perezj@uniandes.edu.co |
 
 ---
 
