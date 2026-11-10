@@ -6,8 +6,6 @@
 
 ### 📦 P4: Entendimiento de Datos
 * [Perfilamiento de Fuentes](P4-Perfilamiento-Fuentes)
-* [Análisis de Calidad de Datos](P4-Analisis-Calidad)
-* [Propuesta y Requerimientos de Negocio](P4-Requerimientos-Negocio)
 
 ---
 
