@@ -7,8 +7,8 @@ Bienvenido a la Wiki central del equipo de trabajo...
 
 ### 👥 Integrantes del Equipo (Grupo 6)
 
-| Nombres y Apellidos | Correo UniAndes | Rol Asignado |
-| :--- | :--- | :--- |
+| Nombres y Apellidos | Correo UniAndes |
+| :--- | :--- |
 | Ximena Meléndez | c.melendezv@uniandes.edu.co |
 | Camila Pérez Cárdenas | a.perez36@uniandes.edu.co |
 | Daniel Felipe Pérez Jaimes | df.perezj@uniandes.edu.co |
