@@ -1,19 +1,17 @@
 # Proyecto: Sistema Analítico y Regulatorio para SaludAlpes (Caso RaSA)
-**Maestría en Inteligencia Analítica de Datos (MIAD) &bull; Universidad de los Andes**  
-**Curso:** Modelado de Datos y ETL &bull; **Semestre 1**
+**Maestría en Inteligencia Analítica de Datos (MIAD) • Universidad de los Andes**  
+**Curso:** Modelado de Datos y ETL • **Semestre 1** • **Grupo 6**  
+**Base de Datos Oficial del Equipo:** `Proyecto_202615_G6`  
 
-Bienvenido a la Wiki central del equipo de trabajo. Este espacio documenta de manera unificada el entendimiento de negocio, calidad de fuentes, arquitectura multidimensional (ROLAP), pipelines de ETL en PySpark y tableros analíticos orientados a la supervisión de planes de salud en Los Alpes.
+Bienvenido a la Wiki central del equipo de trabajo...
 
----
+### 👥 Integrantes del Equipo (Grupo 6)
 
-### 👥 Integrantes del Equipo
-
-| Nombres | Correo UniAndes |
-| :--- | :--- |
-| Maria Paula Escobar Ardila | mp.escobar@uniandes.edu.co |
-| Ximena Meléndez | c.melendezv@uniandes.edu.co |
-| Camila Pérez Cárdenas | a.perez36@uniandes.edu.co |
-| Daniel Felipe Pérez Jaimes | df.perezj@uniandes.edu.co |
+| Nombres y Apellidos | Correo UniAndes | Rol Asignado |
+| :--- | :--- | :--- |
+| **Daniel Felipe Pérez Jaimes** | `df.perezj@uniandes.edu.co` | Líder de Datos / ETL |
+| [Nombre Integrante 2] | `[correo2@uniandes.edu.co]` | Líder de Negocio |
+| [Nombre Integrante 3] | `[correo3@uniandes.edu.co]` | Líder de Analítica y Proyecto |
 
 ---
 
