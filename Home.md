@@ -9,10 +9,9 @@ Bienvenido a la Wiki central del equipo de trabajo...
 
 | Nombres y Apellidos | Correo UniAndes | Rol Asignado |
 | :--- | :--- | :--- |
-| **Daniel Felipe Pérez Jaimes** | `df.perezj@uniandes.edu.co` | Líder de Datos / ETL |
-| [Nombre Integrante 2] | `[correo2@uniandes.edu.co]` | Líder de Negocio |
-| [Nombre Integrante 3] | `[correo3@uniandes.edu.co]` | Líder de Analítica y Proyecto |
-
+| Ximena Meléndez | c.melendezv@uniandes.edu.co |
+| Camila Pérez Cárdenas | a.perez36@uniandes.edu.co |
+| Daniel Felipe Pérez Jaimes | df.perezj@uniandes.edu.co |
 ---
 
 ### 🎯 Contexto y Misión de RaSA
